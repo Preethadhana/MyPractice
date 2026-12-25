@@ -1,3 +1,22 @@
+const obj = {
+    id: 1,
+    item: "Chappati",
+    sidedish: "chenna",
+    1 : false
+}
+
+console.log(obj.item)     // Chappati
+console.log(obj['item'])   // Chappati
+
+
+const item = "item";
+console.log(obj[item]);   // Chappati
+//  Access property dynamically using a variable
+
+const a = [{id: 1},{nam: 'pree'}, {age:23}]
+console.log(a[1].nam)
+
+
 const person = {
     firstName: "Preetha",
     lastName: "Dhana",
